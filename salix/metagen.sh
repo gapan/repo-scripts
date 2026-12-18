@@ -121,6 +121,7 @@ function gen_meta {
 
 function gen_json {
 	pkgtxt2json PACKAGES.TXT > PACKAGES.json
+	gzip -k -9 -f PACKAGES.json
 }
 
 function gen_rss {
